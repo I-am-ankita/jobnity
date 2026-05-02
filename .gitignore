@@ -1,0 +1,17 @@
+# Dependencies - never commit these (hundreds of MB)
+node_modules/
+*/node_modules/
+
+# Environment file - contains your secret keys
+backend/.env
+
+# React build output
+frontend/build/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log* 

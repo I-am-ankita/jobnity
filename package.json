@@ -1,0 +1,16 @@
+{
+  "name": "jobnity",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev":         "concurrently \"npm run server\" \"npm run client\" --names \"API,React\" --prefix-colors \"cyan,magenta\"",
+    "server":      "cd backend  && npm run dev",
+    "client":      "cd frontend && npm start",
+    "install:all": "cd backend && npm install && cd ../frontend && npm install",
+    "seed":        "cd backend  && node seeder.js",
+    "seed:clear":  "cd backend  && node seeder.js --clear"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
